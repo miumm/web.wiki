@@ -11,6 +11,7 @@ Welcome to the hey wiki!
 
 [测试报告](https://github.com/miumm/web/blob/master/task/task8测试)  
 [web应用架构](https://github.com/miumm/web/blob/master/task/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.md)   
+[web应用设计](https://github.com/miumm/web/blob/master/task/task6.md)  
  
 项目展示
 ---------------------------------------------
